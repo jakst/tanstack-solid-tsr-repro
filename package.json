@@ -1,0 +1,20 @@
+{
+  "name": "tanstack-solid-tsr-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "NODE_ENV=production vite build",
+    "start": "vite preview"
+  },
+  "dependencies": {
+    "@solidjs/web": "2.0.4",
+    "@tanstack/solid-router": "2.0.0-rc.12",
+    "@tanstack/solid-start": "2.0.0-rc.12",
+    "solid-js": "2.0.4"
+  },
+  "devDependencies": {
+    "@solidjs/vite-plugin": "3.0.1",
+    "vite": "8.4.0"
+  }
+}
